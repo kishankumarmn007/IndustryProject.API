@@ -1,0 +1,6 @@
+@IndustryProject_HostAddress = http://localhost:5099
+
+GET {{IndustryProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
